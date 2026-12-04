@@ -1,0 +1,9 @@
+{
+  "name": "Studio starter",
+  "short_name": "Starter",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
